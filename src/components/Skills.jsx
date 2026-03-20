@@ -77,7 +77,7 @@ const Skills = () => {
                     <motion.div 
                       initial={{ width: 0 }}
                       whileInView={{ width: `${lang.score}%` }}
-                      viewport={{ once: true, margin: "-100px" }}
+                      viewport={{ once: true, margin: "0px" }}
                       transition={{ duration: 1, delay: 0.5 + index * 0.1, ease: "easeOut" }}
                       className="h-full bg-gradient-to-r from-blue-500 to-purple-500 rounded-full"
                     />
